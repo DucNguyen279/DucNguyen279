@@ -180,9 +180,12 @@
     $("svgDesc").textContent="Nến minh họa cùng cột Volume bên dưới. Nến đang xét có mức Volume "+r.toFixed(1)+" lần trung bình giả định.";
     $("chart").querySelectorAll(":scope > :not(title):not(desc)").forEach(el=>el.remove());
     $("chart").insertAdjacentHTML("beforeend",draw(s,arr,idx));
-    $("priceRead").textContent=visible!=null&&count<=s.signal?s.stages.find(q=>q.count===count)?.text||s.price:s.price;
-    $("volumeRead").textContent=volumeStory(s.kind,r);
-    $("trapRead").textContent=s.trap;$("confirmRead").textContent=s.confirm;$("mnemonic").textContent=s.mnemonic;
+    const beforeResult=Boolean(s.stages&&visible!=null&&count<=s.signal);
+    $("priceRead").textContent=beforeResult?s.stages.find(q=>q.count===count)?.text||s.price:s.price;
+    $("volumeRead").textContent=volumeStory(beforeResult?"topwaiting":s.kind,r);
+    $("trapRead").textContent=beforeResult?"Đủ số lần thử đỉnh chưa xác định bên nào thắng; chưa có cú phá được xác nhận.":s.trap;
+    $("confirmRead").textContent=beforeResult?"Chờ nến đóng dưới đường cổ hoặc đóng trên vùng đỉnh rồi xem có giữ được hay không.":s.confirm;
+    $("mnemonic").textContent=beforeResult?"Đếm số đỉnh là mô tả; chờ giá đóng phá vùng để kết luận.":s.mnemonic;
     $("volumeHint").textContent="Nến đánh dấu: "+Math.round(arr[idx].v)+" đơn vị giả định ≈ "+r.toLocaleString("vi-VN",{maximumFractionDigits:2})+"× mốc 100. Đây không phải Volume USD/JPY thật.";
     document.querySelectorAll(".pick").forEach(btn=>btn.setAttribute("aria-current",String(Number(btn.dataset.i)===current)));
     $("sceneSelect").value=String(current);
