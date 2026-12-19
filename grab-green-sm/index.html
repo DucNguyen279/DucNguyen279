@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1730">
+  <title>Grab và Green SM: biểu đồ tròn Việt Nam 2021–2031</title>
+  <style>
+    :root{--grab:#06a85b;--green:#2468e8;--shopee:#f04452;--be:#f4b827;--gojek:#8055d8;--other:#97a3b6;--ink:#152137;--muted:#55647a;--bg:#f3f7fc;--line:#dbe5ef}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+    a{color:#1751bf}a:hover{text-decoration:none}.wrap{max-width:1150px;margin:0 auto;padding:0 22px}
+    header{background:#0b1730;color:white;padding:50px 0 36px}h1{font-size:clamp(30px,5vw,54px);line-height:1.12;margin:0 0 15px;letter-spacing:-.03em}h2{font-size:clamp(24px,3.5vw,34px);line-height:1.2;margin:0 0 10px}h3{font-size:19px;margin:0 0 4px}.lead{max-width:850px;color:#d5dfef;font-size:clamp(16px,2vw,20px);margin:0 0 24px}
+    .legend{display:flex;gap:10px;flex-wrap:wrap}.key{background:#ffffff15;border:1px solid #ffffff30;border-radius:999px;padding:7px 13px;font-weight:750;color:white}.swatch{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:7px;vertical-align:-1px;background:var(--color)}
+    .quick{display:flex;gap:9px;flex-wrap:wrap;margin:25px 0 0}.quick a{color:#e1ebfa;text-decoration:none;border:1px solid #607089;padding:7px 12px;border-radius:8px;font-weight:650}.quick a:hover{background:#ffffff20}
+    main{padding:20px 0 70px}.section{margin:34px 0 52px}.section-head{display:flex;gap:12px;align-items:center;margin-bottom:9px}.num{font-weight:850;color:#fff;background:#162e5c;padding:6px 12px;border-radius:9px}.description{color:var(--muted);max-width:960px;margin:0 0 18px}
+    .callout{background:white;border-left:5px solid var(--green);border-radius:12px;padding:16px 19px;margin:20px 0;box-shadow:0 4px 22px #15213709}.callout strong{display:block;font-size:20px}.callout p{margin:5px 0 0;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.pie-card{background:white;border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:0 7px 24px #2039660a;min-width:0}.pie-card.future{border:2px dashed #819fe2;background:#f7f9ff}.pie-card small{display:block;color:var(--muted);font-weight:600;margin-bottom:13px;min-height:20px}
+    .pie-row{display:flex;align-items:center;gap:18px}.pie{width:176px;aspect-ratio:1;flex:none;border-radius:50%;background:var(--slices);display:grid;place-items:center;position:relative;box-shadow:0 3px 8px #2039661a}.pie:after{content:"";width:51%;height:51%;border-radius:50%;background:white;position:absolute;box-shadow:0 0 0 1px #e1e9f3}.future .pie:after{background:#f7f9ff}.pie-center{position:relative;z-index:1;font-size:22px;font-weight:850;line-height:1.05;text-align:center}.pie-center span{display:block;color:var(--muted);font-size:11px;margin-top:4px;font-weight:700;line-height:1.25}
+    .entries{flex:1;min-width:0}.entry{display:flex;justify-content:space-between;gap:8px;align-items:center;border-bottom:1px solid #edf1f5;padding:5px 0;font-size:14px}.entry:last-child{border:0}.entry .label{display:inline-flex;align-items:center;gap:8px}.entry b{font-size:17px;font-variant-numeric:tabular-nums}.dot{width:11px;height:11px;flex:none;border-radius:50%;background:var(--color)}
+    .note{font-size:13px;color:var(--muted);margin:12px 0 0}.insight{font-weight:750;color:#19315d;margin:10px 0 0}.forecast-box{background:#eaf0ff;border:1px solid #d4dff9;border-radius:20px;padding:22px;margin-top:22px}.forecast-box h3{font-size:22px}.forecast-box .pie-card{max-width:610px;margin:18px auto 0}.year-buttons{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.year-buttons button{font:inherit;font-weight:800;color:#17325b;background:white;border:1px solid #98acda;padding:10px 15px;border-radius:10px;cursor:pointer}.year-buttons button[aria-pressed="true"]{background:#173c9a;border-color:#173c9a;color:white}.year-buttons button:focus-visible{outline:3px solid #e7951d;outline-offset:3px}
+    .table-wrap{overflow-x:auto;margin-top:14px}table{width:100%;border-collapse:collapse;min-width:480px;background:white;border-radius:12px;overflow:hidden}th,td{padding:10px 13px;text-align:left;border-bottom:1px solid #e7edf4}th{background:#e5ebf9}td:not(:first-child),th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}tr.active{background:#eaf0ff;font-weight:800}.status{color:#5e4b12;background:#fff3c6;padding:3px 8px;border-radius:6px;display:inline-block;font-weight:800}
+    .sources{background:white;border:1px solid var(--line);border-radius:16px;padding:18px 24px}.sources summary{cursor:pointer;font-weight:800;font-size:20px}.sources ol{padding-left:22px}.sources li{margin:6px 0}footer{color:#637286;font-size:13px;margin-top:20px}
+    @media(max-width:760px){.grid{grid-template-columns:1fr}.wrap{padding:0 15px}header{padding:35px 0 28px}.pie-card{padding:16px}.pie{width:156px}.section{margin:30px 0 43px}}
+    @media(max-width:390px){.pie{width:139px}.pie-row{gap:11px}.entry{font-size:12px}.entry b{font-size:15px}}
+    @media print{header{background:#fff;color:#111}.lead,.key,.quick a{color:#333}.pie-card{break-inside:avoid}.section{break-inside:avoid}.forecast-box{break-inside:avoid}}
+  </style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Grab và Green SM<br>qua từng năm</h1>
+  <p class="lead">Biểu đồ tròn dễ đọc trên điện thoại. Phần thực tế và phần giả định 5 năm tới được tách riêng.</p>
+  <div class="legend" aria-label="Màu dùng trong biểu đồ"><span class="key"><i class="swatch" style="--color:var(--grab)"></i>Grab · xanh lá</span><span class="key"><i class="swatch" style="--color:var(--green)"></i>Green SM · xanh dương</span><span class="key"><i class="swatch" style="--color:var(--shopee)"></i>ShopeeFood · đỏ</span><span class="key"><i class="swatch" style="--color:var(--be)"></i>Be · vàng</span></div>
+  <nav class="quick"><a href="#car">Ô tô</a><a href="#bike">Xe máy</a><a href="#food">Đồ ăn</a><a href="#express">Giao hàng</a><a href="#sources">Nguồn</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="callout"><strong>Kết luận nhanh: Green SM dẫn ô tô; Grab còn dẫn xe máy.</strong><p>Thị phần theo giá trị cuốc xe, lựa chọn trong khảo sát và giá trị đơn giao đồ ăn là ba cách đo khác nhau. Xem từng mảng bên dưới; không cộng các hình tròn lại.</p></div>
+  <section class="section" id="car">
+    <div class="section-head"><span class="num">01</span><h2>Gọi ô tô / taxi</h2></div>
+    <p class="description">Bốn mốc <strong>ước tính tỷ trọng GMV</strong> đã công bố. Mốc 2023–2025 là quý IV, 2026 là quý II; không phải thị phần trung bình cả năm. Nhóm đối thủ trong các báo cáo có thể khác nhau. Grab đã phản đối phương pháp tính của Mordor.</p>
+    <div class="grid" id="car-grid"></div>
+    <div class="forecast-box">
+      <span class="status">GIẢ ĐỊNH • CHƯA XẢY RA</span>
+      <h3 style="margin-top:12px">Năm 2027 đến 2031: bấm chọn năm</h3>
+      <p class="description">Chỉ để hình dung một kịch bản: lấy quý II/2026 làm mốc, Green SM giảm 1 điểm phần trăm mỗi năm, Grab tăng 1 điểm, phần còn lại giữ 6,5%. Đây <strong>không phải dự báo chính thức</strong>.</p>
+      <div class="year-buttons" id="year-buttons" aria-label="Chọn năm giả định"></div>
+      <div id="forecast-card" aria-live="polite"></div>
+      <div class="table-wrap"><table><thead><tr><th>Năm</th><th style="color:#087b43">Grab</th><th style="color:#1949b5">Green SM</th><th>Hãng khác</th></tr></thead><tbody id="forecast-table"></tbody></table></div>
+    </div>
+  </section>
+  <section class="section" id="bike"><div class="section-head"><span class="num">02</span><h2>Xe máy chở khách</h2></div>
+    <p class="description">Tỷ lệ người khảo sát chọn <strong>ứng dụng dùng thường xuyên nhất</strong>, không phải thị phần doanh thu. Hai cuộc khảo sát có nhóm người trả lời khác nhau.</p>
+    <div class="grid" id="bike-grid"></div>
+    <p class="note">Không có dữ liệu xe máy theo cùng phương pháp cho từng năm 2025, 2027–2031; để trống thay vì tự điền tỷ lệ.</p>
+  </section>
+  <section class="section" id="food"><div class="section-head"><span class="num">03</span><h2>Giao đồ ăn</h2></div>
+    <p class="description">Thị phần GMV của các nền tảng giao đồ ăn. Green SM Food chỉ bắt đầu hoạt động năm 2025; nguồn năm 2025 không đo được tỷ trọng riêng đáng tin cậy cho Green SM.</p>
+    <div class="grid" id="food-grid"></div>
+    <div class="callout"><strong>Từ 11/01/2027: Green SM Food dự kiến tạm ngừng nhận đơn.</strong><p>Doanh nghiệp chưa công bố thời điểm mở lại, nên chưa thể vẽ hình tròn thị phần Green SM Food cho 2027–2031.</p></div>
+  </section>
+  <section class="section" id="express"><div class="section-head"><span class="num">04</span><h2>Giao hàng nhanh bằng xe máy</h2></div>
+    <p class="description">Tháng 6/2026, GMV <strong>chỉ trong nhóm ba nền tảng được nghiên cứu</strong>, không phải toàn bộ ngành vận chuyển hàng hóa Việt Nam.</p>
+    <div class="grid" id="express-grid"></div>
+    <p class="note">Không có chuỗi GMV cùng cách đo cho 2023–2025 hoặc 2027–2031 trong nhóm này.</p>
+  </section>
+  <details class="sources" id="sources" open><summary>Nguồn số liệu và giới hạn</summary>
+    <ol>
+      <li>Ô tô 2023: <a href="https://baogiaothong.mediacdn.vn/603483875699699712/2024/3/22/so-24-17110768281722076928673.pdf" target="_blank" rel="noopener">bài trích báo cáo Mordor</a>.</li>
+      <li>Ô tô 2024: <a href="https://www.greensm.com/vn-vi/news/xanh-sm-vuot-grab-dan-dau-thi-phan-taxi-cong-nghe-tai-viet-nam" target="_blank" rel="noopener">GSM trích Mordor</a>; đây là nguồn có lợi ích liên quan.</li>
+      <li>Ô tô 2025: <a href="https://vnexpress.net/mordor-intelligence-xanh-sm-vuot-50-thi-phan-goi-xe-cong-nghe-5015512.html" target="_blank" rel="noopener">báo cáo số liệu Mordor</a>.</li>
+      <li>Ô tô 2026: <a href="https://thuonggiaonline.vn/trat-tu-moi-thi-truong-goi-xe-green-sm-thong-tri-san-nha-vuon-ra-the-gioi-post573812.html" target="_blank" rel="noopener">số liệu quý II theo Mordor</a>. <a href="https://vietnambiz.vn/grab-bao-cao-thi-phan-cua-grab-bi-taxi-dien-vuot-qua-la-ket-luan-sai-lech-gui-tin-hieu-khong-chinh-xac-toi-thi-truong-20259411344836.htm" target="_blank" rel="noopener">Grab phản đối phương pháp ước tính</a>.</li>
+      <li>Xe máy 2024: <a href="https://qandme.net/en/report/motorbike-ride-hailing-popularity-2024.html" target="_blank" rel="noopener">khảo sát gốc Q&amp;Me</a>, 316 người dùng thường xuyên tại Hà Nội và TP.HCM.</li>
+      <li>Xe máy 2026: <a href="https://www.decisionlab.co/connected-consumer-h1-2026-report" target="_blank" rel="noopener">khảo sát gốc Decision Lab</a>, 1.477 người dùng trực tuyến; <a href="https://vietnamnews.vn/economy/1803453/digital-platform-leaders-differ-in-popularity-across-generations.html" target="_blank" rel="noopener">các tỷ lệ xe máy được dẫn từ báo cáo</a>.</li>
+      <li>Đồ ăn 2021: <a href="https://thelowdown.momentum.asia/press-release-southeast-asia-online-food-delivery-spend-grows-30-to-hit-new-peak-in-2021-momentum-works/" target="_blank" rel="noopener">Momentum Works</a>. Đồ ăn 2025: <a href="https://thelowdown.momentum.asia/why-deliveroos-exit-from-singapore-isnt-quite-a-surprise/" target="_blank" rel="noopener">Momentum Works</a>.</li>
+      <li>Green SM Food tạm ngưng từ 11/01/2027: <a href="https://vnexpress.net/green-sm-se-ngung-mang-giao-do-an-tu-ngay-11-1-2027-de-nang-cap-nen-tang-5155394.html" target="_blank" rel="noopener">thông báo gửi nhà hàng được báo chí ghi nhận</a>.</li>
+      <li>Giao hàng nhanh tháng 6/2026: <a href="https://cafebiz.vn/green-sm-express-vuot-grab-be-ve-thi-phan-gmv-giao-hang-xe-hai-banh-176260724103344156.chn" target="_blank" rel="noopener">số liệu trích Mordor</a>; chỉ có ba ứng dụng được tính.</li>
+    </ol>
+    <p class="note">Mọi phần có chữ “giả định” là phép tính minh họa của trang này, không phải dữ liệu báo cáo. Cập nhật 19/12/2026.</p>
+  </details>
+  <footer>Trang HTML một tệp: tải lên GitHub Pages dưới tên index.html trong một thư mục để mở bằng đường dẫn /thư-mục/.</footer>
+</main>
+<script>
+  const colors={grab:'#06a85b',green:'#2468e8',shopee:'#f04452',be:'#f4b827',gojek:'#8055d8',other:'#97a3b6'};
+  const car=[
+    {year:'2023',period:'Quý IV · ước tính',items:[['Grab',58.68,'grab'],['Green SM',18.17,'green'],['Hãng khác',23.15,'other']]},
+    {year:'2024',period:'Quý IV · ước tính',items:[['Grab',36.62,'grab'],['Green SM',37.41,'green'],['Hãng khác',25.97,'other']]},
+    {year:'2025',period:'Quý IV · ước tính',items:[['Grab',42.64,'grab'],['Green SM',51.5,'green'],['Hãng khác',5.86,'other']]},
+    {year:'2026',period:'Quý II · ước tính',items:[['Grab',35.2,'grab'],['Green SM',58.3,'green'],['Hãng khác',6.5,'other']]}
+  ];
+  const bike=[
+    {year:'2024',period:'Q&Me · 316 người tại Hà Nội, TP.HCM',items:[['Grab',42,'grab'],['Green SM',19,'green'],['Be',32,'be'],['Gojek',7,'gojek']]},
+    {year:'2026',period:'Decision Lab · khảo sát nửa đầu năm',items:[['Grab',45,'grab'],['Green SM',38,'green'],['Khác',17,'other']]}
+  ];
+  const food=[
+    {year:'2021',period:'Momentum Works · tỷ trọng GMV',items:[['GrabFood',41,'grab'],['ShopeeFood',41,'shopee'],['Các hãng khác',18,'other']]},
+    {year:'2025',period:'Momentum Works · tỷ trọng GMV',items:[['GrabFood',48,'grab'],['ShopeeFood',48,'shopee'],['BeFood và khác',4,'other']]}
+  ];
+  const express=[{year:'2026',period:'Tháng 6 · chỉ trong ba ứng dụng',items:[['Green SM Express',33.7,'green'],['GrabExpress',33.26,'grab'],['Be',33.04,'be']]}];
+  const forecast=[2027,2028,2029,2030,2031].map((year,i)=>({year:String(year),period:'Giả định · không phải số thực',items:[['Grab',36.2+i,'grab'],['Green SM',57.3-i,'green'],['Hãng khác',6.5,'other']]}));
+  const pct=x=>Number.isInteger(x)?String(x):x.toFixed(2).replace(/0+$/,'').replace(/\.$/,'');
+  function card(d,future=false){
+    let start=0;const parts=[];for(const [,n,c] of d.items){let end=start+n;parts.push(`${colors[c]} ${start.toFixed(4)}% ${end.toFixed(4)}%`);start=end}
+    const slice=`conic-gradient(${parts.join(',')})`;
+    const entries=d.items.map(([name,n,c])=>`<div class="entry"><span class="label"><i class="dot" style="--color:${colors[c]}"></i>${name}</span><b>${pct(n)}%</b></div>`).join('');
+    return `<article class="pie-card ${future?'future':''}"><h3>${d.year}${future?' · Kịch bản':''}</h3><small>${d.period}</small><div class="pie-row"><div class="pie" style="--slices:${slice}" role="img" aria-label="${d.year}: ${d.items.map(([name,n])=>`${name} ${pct(n)} phần trăm`).join(', ')}"><div class="pie-center">${d.year}<span>${future?'GIẢ ĐỊNH':'SỐ CÔNG BỐ'}</span></div></div><div class="entries">${entries}</div></div></article>`;
+  }
+  document.querySelector('#car-grid').innerHTML=car.map(d=>card(d)).join('');
+  document.querySelector('#bike-grid').innerHTML=bike.map(d=>card(d)).join('');
+  document.querySelector('#food-grid').innerHTML=food.map(d=>card(d)).join('');
+  document.querySelector('#express-grid').innerHTML=express.map(d=>card(d)).join('');
+  const buttons=document.querySelector('#year-buttons'),table=document.querySelector('#forecast-table');
+  buttons.innerHTML=forecast.map(d=>`<button type="button" data-year="${d.year}" aria-pressed="false">${d.year}</button>`).join('');
+  table.innerHTML=forecast.map(d=>`<tr data-year="${d.year}"><td>${d.year}</td><td>${pct(d.items[0][1])}%</td><td>${pct(d.items[1][1])}%</td><td>6,5%</td></tr>`).join('');
+  function choose(year){const d=forecast.find(x=>x.year===year);document.querySelector('#forecast-card').innerHTML=card(d,true);buttons.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.year===year)));table.querySelectorAll('tr').forEach(r=>r.classList.toggle('active',r.dataset.year===year))}
+  buttons.addEventListener('click',e=>{if(e.target.matches('button[data-year]'))choose(e.target.dataset.year)});choose('2027');
+</script>
+</body>
+</html>
